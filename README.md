@@ -1,16 +1,37 @@
-## Hi there 👋
+# Olá, eu sou o Dyego Campos! 👋
 
-<!--
-**DyegoCampos/DyegoCampos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência de Dados** e entusiasta do desenvolvimento **Backend**. Atualmente, estou focado em construir aplicações eficientes, gerenciar bancos de dados estruturados e integrar soluções completas com Python.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Minhas Especialidades & Tecnologias
+
+* **Linguagens:** Python, Go
+* **Frameworks Web:** Flask
+* **Bancos de Dados:** SQL, MySQL, SQLite
+* **Ferramentas e DevOps:** Git, GitHub, AWS (Elastic Beanstalk / EC2)
+
+---
+
+### 🚀 Projetos em Destaque
+
+* **E-commerce REST API:** Uma API robusta desenvolvida em Python e Flask, contando com autenticação de usuários (Flask-Login), gerenciamento de banco de dados relacional com SQLAlchemy e deploy automatizado na nuvem utilizando a AWS CLI.
+
+---
+
+### 🎓 Formação & Certificações
+
+* **Graduação Tecnológica em Ciência de Dados** – UNINTER (Duração: 2,5 anos)
+  * *Status:* Em andamento (1º semestre concluído)
+  * *Foco:* Análise de dados, estruturas relacionais e soluções analíticas.
+
+* **Introdução ao Python (Especialização/Formação)** – Faculdade de Tecnologia Rocketseat (Carga horária: 10h)
+  * *Conteúdos:* Fundamentos do Python, Conceitos de API, Métodos HTTP, Banco de dados, Flask, Autenticação com Flask-Login e Deploy.
+
+
+---
+
+### 📫 Como me encontrar
+
+* **LinkedIn:**
+* **E-mail:** dyegoalvescampos@gmail.com
