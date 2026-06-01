@@ -33,5 +33,5 @@ Estudante de **Ciência de Dados** e entusiasta do desenvolvimento **Backend**. 
 
 ### 📫 Como me encontrar
 
-* **LinkedIn:**
+* **LinkedIn:** www.linkedin.com/in/dyego-campos-5083b7413
 * **E-mail:** dyegoalvescampos@gmail.com
